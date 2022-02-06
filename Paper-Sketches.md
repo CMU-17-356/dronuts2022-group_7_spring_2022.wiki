@@ -1,7 +1,6 @@
 # Customer Sketches
-> Rui
-placeholder
-> Jas
-placeholder
-> Alex
-placeholder
+Paper sketches For customer related UI
+## Rui
+## Jas
+## Alex
+## Nithin
