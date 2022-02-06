@@ -1,1 +1,7 @@
-Paper Sketches for Sprint 1
+# Customer Sketches
+> Rui
+placeholder
+> Jas
+placeholder
+> Alex
+placeholder
