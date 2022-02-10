@@ -111,36 +111,42 @@
 }
 ```
 
-Drones
+## Drones
+```
 {
 	“id” : “1”
 	“orders” : [“1”, “3”]
 	“battery” : 0.12
 	“status” : “recharging”
 }
+```
 
-Order:
+## Order:
+```
 {
-	“id” : “1”
-	“customer_id” : “1”,
-“donuts” : [
+   “id” : “1”
+   “customer_id” : “1”,
+   “donuts” : [
 	{
-		“donut_id”: “3”,
-“quantity”: 1
+	   “donut_id”: “3”,
+           “quantity”: 1
 
+        }
+   ]
+   “cost” : 3.45,
+   “drone_id” : “1”,
+   “time_placed” : 2022-02-09 10:30:30,
+   “time_picked” : 2022-02-09 10:49:30,
+   “time_delivered” : 2022-02-09 11:00:00
 }
-]
-“cost” : 3.45,
-“drone_id” : “1”,
-“time_placed” : 2022-02-09 10:30:30,
-“time_picked” : 2022-02-09 10:49:30,
-“time_delivered” : 2022-02-09 11:00:00
-}
-Feedback:
+```
+## Feedback:
+```
 {
-	“customer_id” : “1”,
-	“order_id” : “1”,
-“rating” : 4
-“feedback” : “Was amazing. Will order again. Maybe.”
+   “customer_id” : “1”,
+   “order_id” : “1”,
+   “rating” : 4
+   “feedback” : “Was amazing. Will order again. Maybe.”
 }
+```
 
