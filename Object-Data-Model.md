@@ -1,5 +1,5 @@
-###Object Model:
-##Customer:
+# Object Model:
+## Customer:
 ```
 { 
 “id” : String,
@@ -8,11 +8,11 @@
 “full_name” : String, 
 “addresses”: [String]
 }
-
 ```
 
 
-Employee:
+## Employee:
+```
 { 
 “id” : String,
 “username” : String, 
@@ -21,7 +21,9 @@ Employee:
 “full_name” : String, 
 “position” : String
 }
-Drones:
+```
+## Drones:
+```
 {
 	“id” : String
 	“orders” : [String] // Reference to other ORDER objects
@@ -29,19 +31,23 @@ Drones:
 	“status” : ?String // Could also be an enumerated type, with statuses ranging 
          between “recharging”, “delivering”, “returning”, etc.
 }
-Donut:
+```
+## Donut:
+```
 {
 “id”: string,
-	“name” :  String, 
+“name” :  String, 
 “description”: String, 
 “image” : String, // path to donut images saved
 “price”: float, 
 “quantity”: Integer, //  number of donuts in inventory
 
 }
+```
 
 
-Order:
+## Order:
+```
 {
 	“id” : String
 	“customer_id” : String,
