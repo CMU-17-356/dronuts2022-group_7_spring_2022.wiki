@@ -1,5 +1,5 @@
 # Customer Sketches
-Paper sketches For customer related UI
+Paper sketches for customer related UI
 ## Rui
 
 ## Jas
@@ -9,7 +9,7 @@ https://drive.google.com/file/d/1NqY0Ob9elzmn5WLDb2Zrmwjx8ZxzSL2l/view?usp=shari
 https://drive.google.com/file/d/1aj7TCXrP-EpdB6NbbkiAhS8M7dXGCCh2/view?usp=sharing
 
 # Employee Sketches
-Paper sketches For employee related UI
+Paper sketches for employee related UI
 ## Rui
 ## Jas
 ## Alex
