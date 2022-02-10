@@ -1,13 +1,13 @@
 Object Model:
 Customer:
-`{ 
+```{ 
 	“id” : String,
 “username” : String, 
 “password” : String, // Salted, Hashed Password., 
 “full_name” : String, 
 “addresses”: [String]
 }
-`
+```
 
 
 Employee:
