@@ -2,7 +2,7 @@
 ## Customer:
 ```
 { 
-   “id” : String,
+   “id” : ObjectId,
    “username” : String, 
    “password” : String, // Salted, Hashed Password., 
    “full_name” : String, 
@@ -14,7 +14,7 @@
 ## Employee:
 ```
 { 
-   “id” : String,
+   “id” : ObjectId,
    “username” : String, 
    “password” : String, // Salted, Hashed Password.
    “full_name” : String, 
@@ -24,7 +24,7 @@
 ## Drones:
 ```
 {
-   “id” : String
+   “id” : ObjectId
    “orders” : [String] // Reference to other ORDER objects
    “battery” : Float // Out of 1.0
    “status” : ?String // Could also be an enumerated type, with statuses ranging between “recharging”, “delivering”, “returning”, etc.
@@ -33,7 +33,7 @@
 ## Donut:
 ```
 {
-   “id”: string,
+   “id”: ObjectId,
    “name” :  String, 
    “description”: String, 
    “image” : String, // path to donut images saved
@@ -47,7 +47,7 @@
 ## Order:
 ```
 {
-   “id” : String
+   “id” : ObjectId
    “customer_id” : String,
    “donuts” : [
 	{
@@ -66,7 +66,7 @@
 ## Feedback:
 ```
 {
-   “customer_id” : String,
+   “customer_id” : ObjectId,
    “order_id” : String,
    “rating” : float, // out of 5
    “feedback” : String 
