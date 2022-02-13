@@ -16,8 +16,7 @@
 { 
    “id” : String,
    “username” : String, 
-   “password” : String, // Salted, Hashed Password.,
-   “employee_id”: String, // a unique identifier of a donut
+   “password” : String, // Salted, Hashed Password.
    “full_name” : String, 
    “position” : String
 }
