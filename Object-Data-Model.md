@@ -25,7 +25,7 @@
 ```
 {
    “id” : ObjectId
-   “orders” : [String] // Reference to other ORDER objects
+   “orders” : [object_id: ObjectId] // Reference to other ORDER objects
    “battery” : Float // Out of 1.0
    “status” : ?String // Could also be an enumerated type, with statuses ranging between “recharging”, “delivering”, “returning”, etc.
 }
