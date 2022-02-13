@@ -92,7 +92,6 @@
    “Id”: “6”,
    “username” : “butt”, 
    “password” : “735ed12abec12bdcb42b”, 
-   “employee_id”: “123”,
    “full_name” : “Rick Sanchez”, 
    “position” : “Manager”
 }
