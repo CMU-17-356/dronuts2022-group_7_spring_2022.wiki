@@ -10,6 +10,7 @@ https://drive.google.com/file/d/1NqY0Ob9elzmn5WLDb2Zrmwjx8ZxzSL2l/view?usp=shari
 ## Nithin
 https://drive.google.com/file/d/1aj7TCXrP-EpdB6NbbkiAhS8M7dXGCCh2/view?usp=sharing
 ## Gus
+https://drive.google.com/drive/folders/1mO0aX3Ne5PpfhdXFjkjKU9Wc3fgx2doA?usp=sharing
 
 # Employee Sketches
 Paper sketches for employee related UI
@@ -22,3 +23,4 @@ https://drive.google.com/file/d/1MfvjEeF6nbq5Bot2-tz78SSwxss_D3nF/view?usp=shari
 ## Nithin
 https://drive.google.com/file/d/1Aq0QvRGq5HClTFiWlraaeXaat9LVIfsQ/view?usp=sharing
 ## Gus
+https://drive.google.com/drive/folders/1mO0aX3Ne5PpfhdXFjkjKU9Wc3fgx2doA?usp=sharing
