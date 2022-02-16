@@ -1,7 +1,7 @@
 # Customer Sketches
 Paper sketches for customer related UI
 ## Rui
-
+https://drive.google.com/file/d/1O4oiDCZEctXm8fM_KIYEiOSYGDHpHDTd/view?usp=sharing
 ## Jas
 https://drive.google.com/drive/folders/1ENqA822g8BRHCldd5ijkVBWMkd1G4qR_?usp=sharing
 
@@ -15,6 +15,7 @@ https://drive.google.com/drive/folders/1mO0aX3Ne5PpfhdXFjkjKU9Wc3fgx2doA?usp=sha
 # Employee Sketches
 Paper sketches for employee related UI
 ## Rui
+https://drive.google.com/file/d/1dbAcAqil0HAQF1xE-2vwAg5Un8705R4m/view?usp=sharing
 ## Jas
 https://drive.google.com/drive/folders/1tE9BkjGpBdiz4EmiB7gaWHQCbwim5XE9?usp=sharing
 
