@@ -1,5 +1,5 @@
 # Object Model:
-# (note: to be consistent with type restriction given by Typescript, both float and integers will be represented as "Number")
+(note: to be consistent with type restriction given by Typescript, both float and integers will be represented as "Number")
 ## Customer:
 ```
 { 
