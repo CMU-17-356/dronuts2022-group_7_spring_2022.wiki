@@ -1,5 +1,9 @@
 # Customer Sketches
 Paper sketches for customer related UI
+## General link to all of our sketches\
+
+https://drive.google.com/drive/folders/14_pPGk8Xz55FH-Q8OX4Kgq9TkoTCMpwH?usp=sharing
+
 ## Rui
 https://drive.google.com/file/d/1O4oiDCZEctXm8fM_KIYEiOSYGDHpHDTd/view?usp=sharing
 ## Jas
